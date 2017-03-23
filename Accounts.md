@@ -1,5 +1,3 @@
-## Accounts
-
 The following examples explain how the accounts functions can be utilised and what is available in the SDK.
 
 ### Supported functions
