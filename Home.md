@@ -1,0 +1,27 @@
+## Welcome to the Xero-Node Wiki!
+
+This will provide an overview of how to use each of the SDK functions that have been made available within the xero-node SDK.
+
+The following functions are being documented:
+
+The following Xero API functions are supported:
+* Accounts
+* Bank Transactions
+* Bank Transfers
+* Branding Themes
+* Contacts
+* Credit Notes
+* Currencies
+* Invoices
+* Invoice Reminders
+* Items
+* Journals
+* Organisations
+* Payments
+* Tax Rates
+* Tracking Categories (and Tracking Options)
+* Users
+
+If you need further support, please raise an issue in Github or contact api@xero.com.
+
+
