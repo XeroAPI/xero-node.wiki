@@ -13,7 +13,7 @@ The following Xero API functions are supported:
 * [Branding Themes](https://github.com/XeroAPI/xero-node/wiki/Branding-Themes)
 * [Contacts](https://github.com/XeroAPI/xero-node/wiki/Contacts)
 * [Credit Notes (and Allocations)](https://github.com/XeroAPI/xero-node/wiki/Credit-Notes)
-* Currencies
+* [Currencies](https://github.com/XeroAPI/xero-node/wiki/Currencies)
 * Invoices
 * Invoice Reminders
 * Items
