@@ -5,7 +5,7 @@ This will provide an overview of how to use each of the SDK functions that have 
 The following Xero API functions are supported:
 
 **Accounting API**
-* Accounts
+* [Accounts](https://github.com/XeroAPI/xero-node/wiki/Accounts)
 * Bank Transactions
 * Bank Transfers
 * Branding Themes
