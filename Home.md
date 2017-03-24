@@ -11,7 +11,7 @@ The following Xero API functions are supported:
 * [Bank Transactions](https://github.com/XeroAPI/xero-node/wiki/Bank-Transactions)
 * [Bank Transfers](https://github.com/XeroAPI/xero-node/wiki/Bank-Transfers)
 * [Branding Themes](https://github.com/XeroAPI/xero-node/wiki/Branding-Themes)
-* Contacts
+* [Contacts](https://github.com/XeroAPI/xero-node/wiki/Contacts)
 * Credit Notes (and Allocations)
 * Currencies
 * Invoices
