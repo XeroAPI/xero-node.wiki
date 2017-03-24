@@ -61,7 +61,7 @@ This functionality allows developers to create multiple accounts in one call to 
 
 ```javascript
 
-var acctData = [{
+var data = [{
     Code: '111',
     Name: 'My Bank Account',
     Type: 'BANK',
@@ -79,10 +79,10 @@ accounts.push(xeroClient.core.accounts.newAccount(data[0]));
 accounts.push(xeroClient.core.accounts.newAccount(data[1]));
 
 xeroClient.core.accounts.saveAccounts(accounts)
-    .then(function(accounts) {
+    .then(function(response) {
         //Accounts have been created 
-        console.log(accounts.entities[0].Code); // '111'
-        console.log(accounts.entities[1].Code); // '222'
+        console.log(response.entities[0].Code); // '111'
+        console.log(response.entities[1].Code); // '222'
     })
     .catch(function(err) {
         //Some error occurred
