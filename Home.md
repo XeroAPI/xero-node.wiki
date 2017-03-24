@@ -2,8 +2,6 @@
 
 This will provide an overview of how to use each of the SDK functions that have been made available within the xero-node SDK.
 
-The following functions are being documented:
-
 The following Xero API functions are supported:
 * Accounts
 * Bank Transactions
