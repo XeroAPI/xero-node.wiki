@@ -15,10 +15,10 @@ The entity helper that has been created for the bank transfers functions exists 
 
 This helper contains the following functions:
 
-* `newbankTransfer(data[, options])`
-* `newbankTransfers(data)`
-* `getbankTransfer(id[, modifiedAfter])`
-* `getbankTransfers([options])`
+* `newBankTransfer(data[, options])`
+* `newBankTransfers(data)`
+* `getBankTransfer(id[, modifiedAfter])`
+* `getBankTransfers([options])`
 
 ### Creating a new Bank Transfer
 
