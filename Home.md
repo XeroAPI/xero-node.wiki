@@ -14,7 +14,7 @@ The following Xero API functions are supported:
 * [Contacts](https://github.com/XeroAPI/xero-node/wiki/Contacts)
 * [Credit Notes (and Allocations)](https://github.com/XeroAPI/xero-node/wiki/Credit-Notes)
 * [Currencies](https://github.com/XeroAPI/xero-node/wiki/Currencies)
-* Invoices
+* [Invoices](https://github.com/XeroAPI/xero-node/wiki/Invoices)
 * Invoice Reminders
 * Items
 * Journals
