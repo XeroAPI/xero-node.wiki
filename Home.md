@@ -16,7 +16,7 @@ The following Xero API functions are supported:
 * [Currencies](https://github.com/XeroAPI/xero-node/wiki/Currencies)
 * [Invoices](https://github.com/XeroAPI/xero-node/wiki/Invoices)
 * [Invoice Reminders](https://github.com/XeroAPI/xero-node/wiki/Invoice-Reminders)
-* Items
+* [Items](https://github.com/XeroAPI/xero-node/wiki/Items)
 * Journals
 * Organisations
 * Payments
