@@ -37,25 +37,15 @@ Endpoints not currently supported:
 * Receipts
 * Repeating Invoices
 
-**Payroll API - AU**
+### Other Xero APIs
 
-Not currently supported. Check back soon.
+Support for the other Xero APIs is not currently available, but is coming soon.
 
-**Payroll API - US**
-
-Not currently supported. Check back soon.
-
-**Assets**
-
-Not currently supported. Check back soon.
-
-**Files**
-
-Not currently supported. Check back soon.
-
-**Xero Practice Manager**
-
-Not currently supported. Check back soon.
+* Payroll API - AU
+* Payroll API - US
+* Assets
+* Files
+* Xero Practice Manager
 
 
 If you need further support, please raise an issue in Github or contact api@xero.com.
