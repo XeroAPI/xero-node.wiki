@@ -2,7 +2,7 @@ The following examples explain the Invoice Reminders section of the SDK.  The AP
 
 ### Supported functions
 
-* Retrieve Invoice Reminders (all, paginated, by ID, with 'where' clause)
+* Retrieve Invoice Reminder Setting
 
 These functions are explained further below.
 
