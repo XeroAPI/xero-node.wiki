@@ -5,7 +5,6 @@ The following examples explain the Contacts section of the SDK.  The API documen
 * Create New Contacts
 * Retrieve Contacts (all, paginated, by ID, with 'where' clause)
 * Update Contacts
-* Delete Contacts
 
 These functions are explained further below.
 
