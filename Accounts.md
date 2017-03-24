@@ -1,4 +1,4 @@
-The following examples explain how the accounts functions can be utilised and what is available in the SDK.
+The following examples explain the Accounts section of the SDK.  The API documentation on Accounts can be found [here](https://developer.xero.com/documentation/api/accounts).
 
 ### Supported functions
 
@@ -18,8 +18,8 @@ The entity helper that has been created for the accounts functions exists in the
 This helper contains the following functions:
 
 * `newAccount(data[, options])`
-* `getAccount(id[, modifiedAfter])`
 * `getAccounts([options])`
+* `getAccount(id[, modifiedAfter])`
 * `deleteAccount(id)`
 * `saveAccounts(accounts[, options])`
 
@@ -55,9 +55,9 @@ Some points to note with the code snippet above:
 * The promise that is returned by the `.save()` function contains a response object.  This has a bunch of information about the state of the response, but also contains an `entities` array.  This array is what actually contains the object that was just created. 
 * For single object saving, this `entities` array should only ever contain one element, but some objects support a multiple object save and in this case the `entities` array will contain all of the objects that were created.
 
-### Retrieving Accounts
+### Retrieving All Accounts
 
-This example shows how to retrieve all accounts.
+This example shows how to retrieve all accounts in a single call.
 
 ```javascript
 
@@ -72,3 +72,37 @@ xeroClient.core.accounts.getAccounts()
 ```
 
 * When using the getAccounts method, as no object is being saved there is no `entities` array.  Instead you are provided an array of account objects that you can use directly in your application.
+
+### Retrieving Account by ID
+
+This example shows how to retrieve an account using the Xero supplied GUID.
+
+```javascript
+
+var myAcctID = '75520d2e-e19d-4f36-b19b-e3b9000b2daa';
+
+xeroClient.core.accounts.getAccount(myAcctID)
+   .then(function(account) {
+      //We've got the account so do something useful
+      console.log(account.Name);
+   });
+```
+
+### Retrieving Account with filters
+
+This example shows how to retrieve an account using the 'where' filter.
+
+```javascript
+
+//filter accounts that are type Bank
+var filter = 'Type == "BANK"';
+
+xeroClient.core.accounts.getAccounts({where: filter})
+   .then(function(accounts) {
+      //We've got some accounts
+      accounts.forEach(function(account){
+         //do something useful
+         console.log(account.Type); //will be 'BANK'
+      });
+   })
+```
