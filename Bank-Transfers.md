@@ -130,7 +130,7 @@ This example shows how to retrieve a Bank Transfer using the 'where' filter.
 
 ```javascript
 
-//filter bank transfers that are type SPEND
+//filter bank transfers that don't have any attachments
 var filter = 'HasAttachments == false';
 
 xeroClient.core.bankTransfers.getBankTransfers({where: filter})
