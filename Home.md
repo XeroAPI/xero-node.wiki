@@ -10,7 +10,7 @@ The following Xero API functions are supported:
 * Bank Transfers
 * Branding Themes
 * Contacts
-* Credit Notes
+* Credit Notes (and Allocations)
 * Currencies
 * Invoices
 * Invoice Reminders
