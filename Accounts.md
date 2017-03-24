@@ -113,7 +113,7 @@ This example shows how to retrieve a list of accounts that have been updated sin
 
 ```javascript
 
-//filter accounts that are type Bank
+//Return dates with an UpdatedDateUTC greater than midnight on March 24th, 2017.
 var modifiedDate = new Date("March 24, 2017 00:00:00");
 
 xeroClient.core.accounts.getAccounts({ modifiedAfter: modifiedDate })
