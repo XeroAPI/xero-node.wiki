@@ -8,7 +8,7 @@ The following Xero API functions are supported:
 * [Accounts](https://github.com/XeroAPI/xero-node/wiki/Accounts)
 * [Bank Transactions](https://github.com/XeroAPI/xero-node/wiki/Bank-Transactions)
 * [Bank Transfers](https://github.com/XeroAPI/xero-node/wiki/Bank-Transfers)
-* Branding Themes
+* [Branding Themes](https://github.com/XeroAPI/xero-node/wiki/Branding-Themes)
 * Contacts
 * Credit Notes (and Allocations)
 * Currencies
