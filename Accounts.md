@@ -125,3 +125,39 @@ xeroClient.core.accounts.getAccounts({ modifiedAfter: modifiedDate })
       });
    })
 ```
+
+### Updating Accounts
+
+This example shows how to update an account that's been retrieved via the SDK.
+
+```javascript
+
+var someAcctID = '75520d2e-e19d-4f36-b19b-e3b9000b2daa';
+
+xeroClient.core.accounts.getAccount(someAcctID)
+   .then(function(account) {
+      //We've got the account so now let's change the name
+      account.Name = 'My awesome new name';
+
+      account.save()
+         .then(function(response) {
+            var thisAccount = response.entities[0];
+            console.log(thisAccount.Name); //'My awesome new name'
+         })
+   });
+```
+
+### Deleting Accounts
+
+This example shows how to delete an account.
+
+```javascript
+
+var someAcctID = '75520d2e-e19d-4f36-b19b-e3b9000b2daa';
+
+xeroClient.core.accounts.deleteAccount(someAcctID)
+   .then(function(response) {
+      //We've got a response, so let's check the status
+      console.log(response.Status); //Should be 'OK'
+   });
+```
