@@ -54,7 +54,7 @@ This example shows how to retrieve a Branding Theme using the 'where' filter.
 
 ```javascript
 
-//filter branding themes that are type SPEND
+//filter branding themes that have name == 'Standard'
 var filter = 'Name == "Standard"';
 
 xeroClient.core.brandingThemes.getBrandingThemes({where: filter})
