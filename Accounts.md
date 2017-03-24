@@ -55,6 +55,40 @@ Some points to note with the code snippet above:
 * The promise that is returned by the `.save()` function contains a response object.  This has a bunch of information about the state of the response, but also contains an `entities` array.  This array is what actually contains the object that was just created. 
 * For single object saving, this `entities` array should only ever contain one element, but some objects support a multiple object save and in this case the `entities` array will contain all of the objects that were created.
 
+### Creating multiple accounts
+
+This functionality allows developers to create multiple accounts in one call to the SDK, rather than iterating.
+
+```javascript
+
+var acctData = [{
+    Code: '111',
+    Name: 'My Bank Account',
+    Type: 'BANK',
+    BankAccountNumber: '111-222-0000000',
+},{
+    Code: '222',
+    Name: 'My 2nd Bank Account',
+    Type: 'BANK',
+    BankAccountNumber: '222-333-0000000',
+}];
+
+var accounts = [];
+
+accounts.push(xeroClient.core.accounts.newAccount(data[0]));
+accounts.push(xeroClient.core.accounts.newAccount(data[1]));
+
+xeroClient.core.accounts.saveAccounts(accounts)
+    .then(function(accounts) {
+        //Accounts have been created 
+        console.log(accounts.entities[0].Code); // '111'
+        console.log(accounts.entities[1].Code); // '222'
+    })
+    .catch(function(err) {
+        //Some error occurred
+    });
+```
+
 ### Retrieving All Accounts
 
 This example shows how to retrieve all accounts in a single call.
