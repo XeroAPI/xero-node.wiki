@@ -18,6 +18,7 @@ The following Xero API functions are supported:
 * Journals
 * Organisations
 * Payments
+* Reports (except BAS/GST and 1099 reports)
 * Tax Rates
 * Tracking Categories (and Tracking Options)
 * Users
