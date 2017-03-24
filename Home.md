@@ -6,7 +6,7 @@ The following Xero API functions are supported:
 
 **Accounting API**
 * [Accounts](https://github.com/XeroAPI/xero-node/wiki/Accounts)
-* Bank Transactions
+* [Bank Transactions](https://github.com/XeroAPI/xero-node/wiki/Bank-Transactions)
 * Bank Transfers
 * Branding Themes
 * Contacts
