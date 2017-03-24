@@ -101,7 +101,7 @@ xeroClient.core.bankTransactions.newBankTransactions(bankTransactions)
     .then(function(response) {
         //Bank Transactions have been created 
         console.log(response.entities[0].Contact.Name); // 'Johnny McGibbons'
-        console.log(response.entities[0].Contact.Name); // 'Freddy McGibbons'
+        console.log(response.entities[1].Contact.Name); // 'Freddy McGibbons'
     })
     .catch(function(err) {
         //Some error occurred
