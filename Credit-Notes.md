@@ -147,7 +147,7 @@ This example shows how to retrieve an credit note using the 'where' filter.
 
 ```javascript
 
-//filter creditNotes that are type Customer
+//filter creditNotes that have status == 'AUTHORISED'
 var filter = 'Status == "AUTHORISED"';
 
 xeroClient.core.creditNotes.getCreditNotes({where: filter})
