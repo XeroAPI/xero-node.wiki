@@ -9,7 +9,7 @@ These functions are explained further below.
 
 ### Entity Helper
 
-The entity helper that has been created for the accounts functions exists in the following place:
+The entity helper that has been created for the bank transactions functions exists in the following place:
 
 `client.core.bankTransactions`
 
@@ -94,8 +94,8 @@ var data = [{
 
 var bankTransactions = [];
 
-bankTransactions.push(xeroClient.core.accounts.newBankTransaction(data[0]));
-bankTransactions.push(xeroClient.core.accounts.newBankTransaction(data[1]));
+bankTransactions.push(xeroClient.core.bankTransactions.newBankTransaction(data[0]));
+bankTransactions.push(xeroClient.core.bankTransactions.newBankTransaction(data[1]));
 
 xeroClient.core.bankTransactions.newBankTransactions(bankTransactions)
     .then(function(response) {
@@ -114,7 +114,7 @@ This example shows how to retrieve all Bank Transactions in a single call.
 
 ```javascript
 
-xeroClient.core.accounts.getBankTransactions()
+xeroClient.core.bankTransactions.getBankTransactions()
    .then(function(bankTransactions) {
       //We've got some Bank Transactions
       bankTransactions.forEach(function(transaction){
@@ -145,7 +145,7 @@ This example shows how to retrieve a Bank Transaction using the 'where' filter.
 
 ```javascript
 
-//filter accounts that are type Bank
+//filter bank transactions that are type SPEND
 var filter = 'Type == "SPEND"';
 
 xeroClient.core.bankTransactions.getBankTransactions({where: filter})
