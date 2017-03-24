@@ -88,7 +88,7 @@ xeroClient.core.accounts.getAccount(myAcctID)
    });
 ```
 
-### Retrieving Account with filters
+### Retrieving Accounts with filters
 
 This example shows how to retrieve an account using the 'where' filter.
 
@@ -103,6 +103,25 @@ xeroClient.core.accounts.getAccounts({where: filter})
       accounts.forEach(function(account){
          //do something useful
          console.log(account.Type); //will be 'BANK'
+      });
+   })
+```
+
+### Retrieving Accounts Modified Since X
+
+This example shows how to retrieve a list of accounts that have been updated since a specified date.
+
+```javascript
+
+//filter accounts that are type Bank
+var modifiedDate = new Date("March 24, 2017 00:00:00");
+
+xeroClient.core.accounts.getAccounts({ modifiedAfter: modifiedDate })
+   .then(function(accounts) {
+      //We've got some accounts
+      accounts.forEach(function(account){
+         //do something useful
+         console.log(account.Name);
       });
    })
 ```
