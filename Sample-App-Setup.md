@@ -1,5 +1,7 @@
 To help users get up and running with the xero-node SDK quickly, we've included a sample app that is written using the Express library.
 
+https://xero-sample-app.herokuapp.com
+
 ### Clone the Repo
 
 To get this sample app up and running follow these steps;
