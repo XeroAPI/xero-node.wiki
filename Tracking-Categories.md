@@ -18,7 +18,6 @@ The entity helper that has been created for the tracking category functions exis
 This helper contains the following functions:
 
 * `newTrackingCategory(data[, options])`
-* `newTrackingOption(data[, options])`
 * `getTrackingCategories([options])`
 * `getTrackingCategory(id[, modifiedAfter])`
 * `deleteTrackingCategory(id)`
