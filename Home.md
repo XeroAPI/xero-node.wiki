@@ -20,7 +20,7 @@ The following Xero API functions are supported:
 * [Journals](https://github.com/XeroAPI/xero-node/wiki/Journals)
 * [Organisations](https://github.com/XeroAPI/xero-node/wiki/Organisations)
 * [Payments](https://github.com/XeroAPI/xero-node/wiki/Payments)
-* Reports (except BAS/GST and 1099 reports)
+* [Reports (except BAS/GST)](https://github.com/XeroAPI/xero-node/wiki/Reports)
 * Tax Rates
 * Tracking Categories (and Tracking Options)
 * Users
