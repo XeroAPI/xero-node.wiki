@@ -4,6 +4,8 @@ This will provide an overview of how to use each of the SDK functions that have 
 
 [Getting Started? Click here first!](https://github.com/XeroAPI/xero-node/wiki/Creating-an-SDK-Client)
 
+[Looking for a Sample App? Click here!](https://github.com/XeroAPI/xero-node/wiki/Sample-App-Setup)
+
 The following Xero API functions are supported:
 
 **Accounting API**
