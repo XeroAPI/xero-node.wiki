@@ -17,7 +17,7 @@ The following Xero API functions are supported:
 * [Invoices](https://github.com/XeroAPI/xero-node/wiki/Invoices)
 * [Invoice Reminders](https://github.com/XeroAPI/xero-node/wiki/Invoice-Reminders)
 * [Items](https://github.com/XeroAPI/xero-node/wiki/Items)
-* Journals
+* [Journals](https://github.com/XeroAPI/xero-node/wiki/Journals)
 * Organisations
 * Payments
 * Reports (except BAS/GST and 1099 reports)
