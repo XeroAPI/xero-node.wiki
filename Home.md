@@ -22,7 +22,7 @@ The following Xero API functions are supported:
 * [Payments](https://github.com/XeroAPI/xero-node/wiki/Payments)
 * [Reports (except BAS/GST)](https://github.com/XeroAPI/xero-node/wiki/Reports)
 * [Tax Rates](https://github.com/XeroAPI/xero-node/wiki/Tax-Rates)
-* Tracking Categories (and Tracking Options)
+* [Tracking Categories (and Tracking Options)](https://github.com/XeroAPI/xero-node/wiki/Tracking-Categories)
 * Users
 
 Endpoints not currently supported:
