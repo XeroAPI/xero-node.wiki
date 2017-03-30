@@ -41,6 +41,7 @@ Endpoints not currently supported:
 * Quotes
 * Receipts
 * Repeating Invoices
+* Setup
 
 ### Other Xero APIs
 
